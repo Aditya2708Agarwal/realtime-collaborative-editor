@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Collaboration cursor styles (y-prosemirror yCursorPlugin) */
+.ProseMirror-yjs-cursor {
+  border-left: 2px solid;
+  border-color: currentColor;
+  margin-left: -1px;
+  margin-right: -1px;
+  pointer-events: none;
+  position: relative;
+  word-break: normal;
+}
+
+.ProseMirror-yjs-cursor > div {
+  border-radius: 6px 6px 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  left: -1px;
+  line-height: normal;
+  padding: 1px 6px;
+  position: absolute;
+  bottom: 100%;
+  user-select: none;
+  white-space: nowrap;
+  color: #fff;
+}
+
+/* TipTap editor styles */
+.tiptap {
+  outline: none;
+  min-height: 500px;
+  padding: 1.5rem;
+}
+
+.tiptap p {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  color: #94a3b8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
